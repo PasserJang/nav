@@ -406,7 +406,7 @@
           "name": "内网",
           "items": [
             {
-              "name": "immortalWrt",
+              "name": "router",
               "url": "http://10.10.10.1",
               "desc": ""
             },
@@ -421,13 +421,18 @@
               "desc": ""
             },
             {
-              "name": "fnOS",
-              "url": "http://10.10.10.4",
+              "name": "Local-Content-Share",
+              "url": "http://10.10.10.4:8081",
               "desc": ""
             },
             {
-              "name": "PVE",
-              "url": "http://10.10.10.254:8006",
+              "name": "Calibre-Web",
+              "url": "http://10.10.10.4:8083/",
+              "desc": ""
+            },
+            {
+              "name": "fnOS",
+              "url": "http://10.10.10.4",
               "desc": ""
             }
           ]
