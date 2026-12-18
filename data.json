@@ -610,9 +610,9 @@
               "desc": ""
             },
             {
-              "name": "sing-box下载",
-              "url": "https://github.com/SagerNet/sing-box/releases/latest",
-              "desc": "apk(SFA)、exe、ipk、deb等"
+              "name": "分流配置",
+              "url": "https://github.com/SukkaW/Surge",
+              "desc": "SukkaW针对surge、mihomo、singbox等分流配置"
             },
             {
               "name": "canvas-confetti",
