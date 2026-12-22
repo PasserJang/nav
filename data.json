@@ -412,7 +412,7 @@
             },
             {
               "name": "zashBoard",
-              "url": "http://10.10.10.4:9091/ui/zashboard/#/proxies",
+              "url": "http://10.10.10.4:9091/ui/zb/#/proxies",
               "desc": ""
             },
             {
